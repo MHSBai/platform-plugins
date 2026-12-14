@@ -17,7 +17,6 @@ Claude plugin line for solo and small United States law firms on Lawmatics, Clio
 | `tests/` | Lint tests, one failing fixture per rule |
 | `docs/decisions/` | Recorded decisions, including deltas from the plugin documentation |
 | `docs/release.md` | Release controls and steps |
-| `state/` | Project state and execution log |
 
 ## Use
 

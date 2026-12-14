@@ -6,3 +6,8 @@ __pycache__/
 # Stage 2 harvest: clones are untrusted data and are never committed; the ledger is.
 harvest/*
 !harvest/LEDGER.yaml
+
+# Maintainer notes and the local execution log are kept out of the public repository.
+HANDOFF.md
+state/*
+!state/.gitkeep

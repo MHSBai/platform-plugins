@@ -226,7 +226,7 @@ plugins:
 
   - name: mhsb-operations
     kind: operations
-    # Held at pilot until its connector passes tools/release_check.py (HANDOFF.md).
+    # Held at pilot until its connector passes tools/release_check.py (docs/release.md).
     tier: pilot
     license: source_available
     category: operations
@@ -371,7 +371,7 @@ plugins:
 
   - name: mhsb-lawmatics
     kind: platform
-    # Held at pilot until its connector passes tools/release_check.py (HANDOFF.md).
+    # Held at pilot until its connector passes tools/release_check.py (docs/release.md).
     tier: pilot
     license: source_available
     category: platform
@@ -402,7 +402,7 @@ plugins:
 
   - name: mhsb-clio
     kind: platform
-    # Held at pilot until its connector passes tools/release_check.py (HANDOFF.md).
+    # Held at pilot until its connector passes tools/release_check.py (docs/release.md).
     tier: pilot
     license: source_available
     category: platform

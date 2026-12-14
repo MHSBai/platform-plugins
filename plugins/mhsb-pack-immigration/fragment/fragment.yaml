@@ -7,7 +7,7 @@
 # and national origin are excluded from scoring and masked in reports.
 # The IDP worksheet is used only as an element checklist in MHSB's words.
 # Reports: the Catalog's deadline risk inventory has no identifier in the Stage 3 report
-# registry, so it is not listed; see HANDOFF.md.
+# registry, so it is not listed.
 # Adoption: adoption.yaml (NOT ADOPTED). Tier hidden.
 fragment_id: immigration
 practice_area: immigration
