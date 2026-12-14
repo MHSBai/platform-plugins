@@ -8,4 +8,4 @@ Reading level (L06). Flesch-Kincaid grade, 0.39 x (words per sentence) + 11.8 x 
 
 Banned phrases (L05). Applied to user-facing text: plugin READMEs, SKILL.md files, license notices, fragments, templates, the root README and CHANGELOG, and the descriptions in plugin.json and marketplace.json. Words match on word boundaries, so "adjust" does not match "just". Tool source, tests and decision records are outside the scope, because they must name the rules they enforce.
 
-Firm names. The public-repository rule bars pilot firm names. The lint does not carry a denylist, because a list of names, or of hashes of short names, would itself disclose them. The zero-hit check runs from outside the repository (HANDOFF item 5).
+Firm names. The public-repository rule bars pilot firm names. The lint does not carry a denylist, because a list of names, or of hashes of short names, would itself disclose them. The zero-hit check runs from outside the repository.

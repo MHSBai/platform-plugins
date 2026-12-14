@@ -4,7 +4,7 @@ Each entry describes what changed for the people who use the plugins at a firm. 
 
 ## Unreleased (planned as 0.2.0)
 
-Not released. The plugins in the marketplace stay at version 0.1.0 until the tests that use a Claude model pass in full, for routing and for every command (see below and HANDOFF.md). This entry gathers the Stage 2, Stage 8 and Stage 9 changes below. It still reads nothing from a firm's records until the MHSB connectors are in service.
+Not released. The plugins in the marketplace stay at version 0.1.0 until the tests that use a Claude model pass in full, for routing and for every command (see below). This entry gathers the Stage 2, Stage 8 and Stage 9 changes below. It still reads nothing from a firm's records until the MHSB connectors are in service.
 
 What changes for staff:
 

@@ -6,7 +6,7 @@ Release tier: pilot. License: `LicenseRef-MHSB-Source-Available`. Version: 0.1.0
 
 Bundles the MHSB Lawmatics connector (`https://mcp.mhsbsolutions.com/lawmatics`) as a remote MCP server. Every command is read-only.
 
-This plugin is not listed in the marketplace. It is held at tier pilot until its connector passes `tools/release_check.py` (HANDOFF item 8). MHSB installs it for a named firm once the release conditions in the design are met.
+This plugin is not listed in the marketplace. It is held at tier pilot until its connector passes `tools/release_check.py` (see docs/release.md). MHSB installs it for a named firm once the release conditions in the design are met.
 
 ## Commands
 

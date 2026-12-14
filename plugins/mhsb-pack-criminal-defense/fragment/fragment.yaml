@@ -6,7 +6,7 @@
 # Flags are attorney-review flags and never decline. Sensitive fields are excluded from
 # scoring. The NACDL materials are used only as an element checklist in MHSB's words.
 # Reports: the Catalog's speed-to-lead and conversion report has no identifier in the
-# Stage 3 report registry, so it is not listed; see HANDOFF.md.
+# Stage 3 report registry, so it is not listed.
 # Adoption: adoption.yaml (NOT ADOPTED). Tier pilot.
 fragment_id: criminal_defense
 practice_area: criminal_defense
