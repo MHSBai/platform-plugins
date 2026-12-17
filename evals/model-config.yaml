@@ -1,6 +1,6 @@
 # Model eval configuration (tools/model_evals.py).
 #
-# Identifiers checked on 2026-11-04 against https://platform.claude.com/docs/en/about-claude/models
+# Identifiers checked on 2026-11-04 and again on 2026-12-17 against https://platform.claude.com/docs/en/about-claude/models
 # (redirects to /docs/en/models/overview), which lists claude-sonnet-5-5 and claude-opus-5-5 as the
 # current Sonnet and Opus. Prices are the first-party API rates per million tokens; re-check the
 # models page before a run and update both fields together.
