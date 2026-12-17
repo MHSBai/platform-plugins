@@ -749,3 +749,26 @@ $ python -m pytest -q tests/test_ultrareview_tooling.py tests/test_lint.py tests
 ```
 
 The release gate is red as intended. The digest problem follows from P2 and from `0d39e9b`. The pass-rate problems are those of decision 0005, Section 12. `evals/results/model-evals.json` was not edited and no run was made (no key). Remaining item for Richard Berman: a model evaluation rerun on a funded key to replace the stale record before the 0.2.0 release gate can pass (HANDOFF, PP-8 item 6).
+
+### Step 13. Skill revision check against the second run (2026-12-17)
+
+Branch `roo/sleepy-hopper-sgigzr` from `main` at `295c367`. The 24 failed cases and 2 failed routing phrases of the run of 2026-11-10T19:53:46Z were checked against the current text (decision 0005, Section 14). The required string or refusal is stated in the skill for 22 cases. brief-01 had its expectation changed in `0d39e9b`. For matter-status-04, the shared field-for-review rule in all 24 skills now names a matter or lead by its number alone. No scoring rule changed. Model identifiers and prices re-checked against the models page: unchanged. No model was called.
+
+```
+$ python tools/lint.py | tail -1
+lint: 17 rules, 0 error(s), 0 warning(s); reading grade: standard formula, fallback syllable count
+$ python tools/routing_check.py | tail -1
+routing check (description-phrase disjointness): 60 phrases, 895 combinations, 4 command sets, 53700 checks, 0 failure(s)
+$ python tools/skill_evals.py | tail -1
+skill evals (reference-transcript conformance): 24 skills, 144 cases, 144 passed, 0 failure(s)
+$ python tools/gen_manifest.py --check
+generated files current
+$ python tools/pack_evals.py | tail -1
+pack evals: 28 cases, 28 passed, 0 failed
+$ python tools/model_evals.py --check-release | tail -1
+model eval release gate: 4 problem(s)
+$ python -m pytest -q | tail -1
+239 passed, 2 skipped in 315.41s (0:05:15)
+```
+
+The release gate reports 4 problems: the record digest is stale, routing 238 of 240, skills 120 of 144, and `mhsb-firm-core` failing 8 of 48. It needs a funded run on this text (HANDOFF PP-8, item 6).

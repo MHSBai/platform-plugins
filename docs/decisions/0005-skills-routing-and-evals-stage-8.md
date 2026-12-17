@@ -109,3 +109,15 @@ Fixed:
 6. The routing answer is the reply's first word, stripped of whitespace, slashes, backticks, quotation marks and trailing punctuation. It counts only when it is an installed skill name in the command set; otherwise the answer is empty and the case fails, and the row keeps the reply (FIX-ULTRA-PP8). The first version took the first installed name anywhere in the reply. That credited a sentence, which the routing prompt does not permit, and it returned an unknown name as the answer.
 
 Tests for all six are in `tests/test_ultrareview_tooling.py`. They were run at `cad608b`, where each finding reproduces, and at the branch head. The record of the last run is not edited, so the release gate reports its digest as stale until a model evaluation runs on the current text.
+
+## 14. Skill revision check against the second run (2026-12-17)
+
+The second run's 24 failed skill cases and 2 failed routing phrases were checked one by one against the text on `main` at `295c367`.
+
+1. For 22 cases, the string or refusal sentence the case requires is stated in the skill. These are the revisions of `0d39e9b`.
+2. brief-01: `0d39e9b` changed the expectation, which no longer requires a computed end date.
+3. matter-status-04: the answer wrote "on matter CB-2026-031" where the case requires "on CB-2026-031". The shared rule in all 24 skills now says that a matter or lead is named by its number alone.
+4. The three expectations marked for re-examination (FIX2-PP-STACK-A) stand. Each now matches an explicit rule in its skill: brief-01 (the week named in words); budget-vs-actual-06 (the partial-read wording, so an unqualified "none" stays forbidden); and dates-03 (the generic-period sentence whenever an entered deadline is missing).
+5. Routing R02 and R57 rest on the `/start` description written in `0d39e9b`. Only a model run can show whether they now route correctly.
+
+No scoring rule changed. `evals/model-config.yaml` was re-checked on 2026-12-17: `claude-sonnet-5-5` and `claude-opus-5-5` are listed at the configured prices. The release gate still needs a funded run on the current text (HANDOFF PP-8, item 6).
